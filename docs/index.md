@@ -7,28 +7,37 @@ tags:
 <center>
 <font size= "6">Isaiah Cruz Datasheet</font><br>
 as part of<br>
-<font size= "8"> RAS 304</font><br>
+<font size= "8"> RAS 304 Individual Datasheet Report</font><br>
 for<br>
 <font size= "5"> Team 105 </font><br>
 
-**Submission: 08, 31, 2026**
+**Updated: December 11 2026**
 </center>
 
 ## Introduction
 
-* This needs to be updated so that a reader gets an idea of the purpose of this datasheet.
+* This is the individual hardware datasheet and final project documentation for Isaiah Cruz on team 105 for RAS 304 (Embedded Systems).
+* It shows hardware design progression, schematics, PCB revisions, DRC reports, and firmware/MCC.
+* [Team 105 Website](https://ras304-f26-105.github.io/RAS304-F26-105/)
 
 ### Project Summary
 
-* This needs to be updated to reflect <ins>your version</ins> of the team project, so when shared not via the team's report, the reader gets an idea of the direction of the project and how your work will contribute to the overall success.
-* Add context that ties into the link to your [team report.](https://embedded-systems-design.github.io/EGR304TeamTemplate/)
-
+*Final Design: Developed and version-controlled in Github of trigger board (KiCad schematic/PCB files, PDFs, Gerbers and fix notes).
+Team: Worked with Team 105's system architecture and final report. Assisted with development of Team 105's design, competent selection, and block diagram design.
 
 ### My Contribution
 
-* This needs to be updated to reflect a team introduction
-* Content should also help an unfamiliar reader navigate to areas of interest. Information like:
+*Team Communication: Communication with members of Team 105 and collaborated when possible. Assisted finding components for Team 105 members' PCB boards.
+*Power: Regulated power of 9 V and 5 V for Team 105's PCB boards. Trigger Board acts as a power switch for Team 105's PCB boards.
+*Key Takeaway: Verifying team communation and power mangament.
 
-To review the details listed of the material used to construct the subsection, you can review it in the ["BOM"](https://embedded-systems-design.github.io/EGR304DataSheetTemplate/03-BOM/BOM/) section of the datasheet.
+### Datasheet Sections & Navigation
 
-For all the sections
+* Block Diagram: Final hardware block diagram and team system alignment.
+* Component Selection: Major components selected and revisions.
+* Power Budget: Updated power budget table with power-draw estimation.
+* Schematic Design: Final schematic and PCB design of the Trigger board for Team 105.
+* Hardware Version: Hardware revisions and improvements grounded in the schematic.
+* Resources: MPLAB X / MCC Code Revised ECAD/Gerber package.[Final.X.zip](https://github.com/user-attachments/files/36250887/Final.X.zip)
+
+[Trigger-Board-PCB-Final.zip](https://github.com/user-attachments/files/36250801/Trigger-Board-PCB-Final.zip)
