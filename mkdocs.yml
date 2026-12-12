@@ -1,6 +1,6 @@
 site_name: RAS 304 Isaiah Cruz 
-site_url: https://ras304-f26-isaiahcruz.github.io/RAS304-F26-105/
-repo_url: https://github.com/RAS304-F26-105.github.io
+site_url: https://isaiahcruz.github.io/RAS304/
+repo_url: https://github.com/RAS304.github.io
 edit_uri: edit/main/docs/
 theme:
   name: material
