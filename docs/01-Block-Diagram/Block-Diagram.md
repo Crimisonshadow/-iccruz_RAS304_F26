@@ -1,3 +1,4 @@
+
 ---
 title: Individal Block Diagram
 tags:
@@ -21,4 +22,4 @@ To get some initial formatting help, one can view ["here"](https://embedded-syst
 ## Example Block Diagram 
 Showing an example of how to import a screenshot of the block diagram created outside of git and brought into a page.
 
-![Example of Indivial Block diagram ](individual-block-diagram.png)
+![Indivial Block diagram ](<img width="1836" height="2376" alt="individual-block-diagram-IC" src="https://github.com/user-attachments/assets/8d519f3f-002e-4a94-bff5-e27eeb63f896" />)
